@@ -18,17 +18,30 @@ Check supply chains against actively exploited vulnerabilities
 
 ---
 
+### Try it in 10 seconds
+
+```bash
+npx @omnilertlab/mcp-doctor
+# or, on macOS:
+brew tap omnilertlab/tap && brew install mcp-doctor
+```
+
+No account, no card — it scans the MCP configs already on your machine
+(Claude, Cursor, VS Code, Windsurf) and scores them 0–100.
+
 ### Featured
 
 | Project | What it does | |
 |---|---|---|
 | **[mcp-doctor](https://github.com/omnilertlab/mcp-doctor)** | Security scanner for MCP configs in Claude, Cursor, VS Code & Windsurf — secrets, dangerous permissions, tool poisoning, schema drift, 0–100 score, autofix | [Site](https://mcp-doctor.omnilert.tech) · [Glama](https://glama.ai/mcp/servers/omnilertlab/mcp-doctor) |
+| **[mcp-doctor-mac](https://github.com/omnilertlab/mcp-doctor-mac)** | Native macOS menu-bar guard for MCP configs — leaked secrets, dangerous tools, schema drift. Free + Pro $19 once, 14-day trial | [Site](https://mcp-doctor.omnilert.tech) |
 | **[rattle-by-example](https://github.com/omnilertlab/rattle-by-example)** | Learn Anthropic's **Rattle** by example — contracts, specs & proofs, with the interactive *Break the Proof* playground | [Playground](https://rattle.omnilert.tech/#play) |
 | **[mcp-lock](https://github.com/omnilertlab/mcp-lock)** | Pin MCP tool schemas with SHA-256 hashes; fail CI on unreviewed drift | [Trust Ledger](https://ledger.omnilert.tech) |
-| **[mcp-lock-action](https://github.com/omnilertlab/mcp-lock-action)** | GitHub Action that fails CI when pinned MCP tool schemas drift | |
+| **[mcp-lock-action](https://github.com/omnilertlab/mcp-lock-action)** | GitHub Action that fails CI when pinned MCP tool schemas drift | [Trust Ledger](https://ledger.omnilert.tech) |
 | **[camber-cra-guard](https://github.com/omnilertlab/camber-cra-guard)** | CycloneDX SBOM + CISA KEV / ENISA EUVD check for EU CRA Article 14 triage | [Camber](https://camber.omnilert.tech) |
-| **[edge-api-mcp-kits](https://github.com/omnilertlab/edge-api-mcp-kits)** | MCP configs, n8n/Make templates & SDK quickstarts for OmniLertLab Edge APIs | |
-| **[apify-data-workflows](https://github.com/omnilertlab/apify-data-workflows)** | Ready-to-run n8n workflows & MCP configs for public-data Actors | |
+| **[edge-api-mcp-kits](https://github.com/omnilertlab/edge-api-mcp-kits)** | MCP configs, n8n/Make templates & SDK quickstarts for OmniLertLab Edge APIs | [Edge APIs](https://api.omnilert.tech) |
+| **[apify-data-workflows](https://github.com/omnilertlab/apify-data-workflows)** | Ready-to-run n8n workflows & MCP configs for public-data Actors | [omnilert.tech](https://omnilert.tech) |
+| **[homebrew-tap](https://github.com/omnilertlab/homebrew-tap)** | Homebrew tap for OmniLertLab tools (`brew install mcp-doctor`) | [mcp-doctor](https://mcp-doctor.omnilert.tech) |
 
 ### What we build
 
