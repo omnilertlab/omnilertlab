@@ -13,6 +13,7 @@ Check supply chains against actively exploited vulnerabilities
 [![mcp-doctor](https://img.shields.io/badge/mcp--doctor-10B981?style=flat-square)](https://mcp-doctor.omnilert.tech)
 [![Learn Rattle](https://img.shields.io/badge/Learn_Rattle-F59E0B?style=flat-square)](https://rattle.omnilert.tech)
 [![Glama](https://img.shields.io/badge/Glama-8B7CFF?style=flat-square)](https://glama.ai/mcp/servers/omnilertlab/mcp-doctor)
+[![npm](https://img.shields.io/npm/v/@omnilertlab/mcp-doctor?style=flat-square&label=npm&color=CB3837)](https://www.npmjs.com/package/@omnilertlab/mcp-doctor)
 
 </div>
 
@@ -21,7 +22,7 @@ Check supply chains against actively exploited vulnerabilities
 ### Try it in 10 seconds
 
 ```bash
-npx @omnilertlab/mcp-doctor@0.3.1
+npx @omnilertlab/mcp-doctor
 # or, on macOS:
 brew tap omnilertlab/tap && brew install mcp-doctor
 ```
@@ -59,6 +60,6 @@ No account, no card — it scans the MCP configs already on your machine
 
 **[omnilert.tech](https://omnilert.tech)** · **[mcp-doctor](https://mcp-doctor.omnilert.tech)** · **[Learn Rattle](https://rattle.omnilert.tech)**
 
-*If a project saved your config, a star genuinely helps.* ⭐
+*If a project saved your config, [a star on mcp-doctor](https://github.com/omnilertlab/mcp-doctor) genuinely helps.* ⭐
 
 </div>
