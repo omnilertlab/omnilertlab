@@ -21,7 +21,7 @@ Check supply chains against actively exploited vulnerabilities
 ### Try it in 10 seconds
 
 ```bash
-npx @omnilertlab/mcp-doctor
+npx @omnilertlab/mcp-doctor@0.3.1
 # or, on macOS:
 brew tap omnilertlab/tap && brew install mcp-doctor
 ```
