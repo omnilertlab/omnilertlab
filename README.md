@@ -14,6 +14,7 @@ Check supply chains against actively exploited vulnerabilities
 [![Learn Rattle](https://img.shields.io/badge/Learn_Rattle-F59E0B?style=flat-square)](https://rattle.omnilert.tech)
 [![Glama](https://img.shields.io/badge/Glama-8B7CFF?style=flat-square)](https://glama.ai/mcp/servers/omnilertlab/mcp-doctor)
 [![npm](https://img.shields.io/npm/v/@omnilertlab/mcp-doctor?style=flat-square&label=npm&color=CB3837)](https://www.npmjs.com/package/@omnilertlab/mcp-doctor)
+[![mcp-doctor Verified](https://ledger-api.omnilert.tech/v1/badge/verified/mcp-doctor.svg)](https://ledger.omnilert.tech/verified/mcp-doctor)
 
 </div>
 
@@ -29,12 +30,19 @@ brew tap omnilertlab/tap && brew install mcp-doctor
 
 No account, no card — it scans the MCP configs already on your machine
 (Claude, Cursor, VS Code, Windsurf) and scores them 0–100.
+Prefer no terminal? [mcp-doctor for Mac](https://mcp-doctor.omnilert.tech)
+is a free download with the same verdict in your menu bar.
+
+**Shipping an MCP server?** Get the free
+[mcp-doctor Verified](https://ledger.omnilert.tech/verified/mcp-doctor) badge —
+a dated, revocable audit of your install snippet and tool surface against a
+public pass bar. Our own record: **100, zero findings**.
 
 ### Featured
 
 | Project | What it does | |
 |---|---|---|
-| **[mcp-doctor](https://github.com/omnilertlab/mcp-doctor)** | Security scanner for MCP configs in Claude, Cursor, VS Code & Windsurf — secrets, dangerous permissions, tool poisoning, schema drift, 0–100 score, autofix | [Site](https://mcp-doctor.omnilert.tech) · [Glama](https://glama.ai/mcp/servers/omnilertlab/mcp-doctor) |
+| **[mcp-doctor](https://github.com/omnilertlab/mcp-doctor)** | Security scanner for MCP configs in Claude, Cursor, VS Code & Windsurf — secrets, dangerous permissions, tool poisoning, schema drift, 0–100 score, autofix | [Site](https://mcp-doctor.omnilert.tech) · [Glama](https://glama.ai/mcp/servers/omnilertlab/mcp-doctor) · [Verified](https://ledger.omnilert.tech/verified/mcp-doctor) |
 | **[mcp-doctor-mac](https://github.com/omnilertlab/mcp-doctor-mac)** | Native macOS menu-bar guard for MCP configs — leaked secrets, dangerous tools, schema drift. Free + Pro $19 once, 14-day trial | [Site](https://mcp-doctor.omnilert.tech) |
 | **[rattle-by-example](https://github.com/omnilertlab/rattle-by-example)** | Learn Anthropic's **Rattle** by example — contracts, specs & proofs, with the interactive *Break the Proof* playground | [Playground](https://rattle.omnilert.tech/#play) |
 | **[mcp-lock](https://github.com/omnilertlab/mcp-lock)** | Pin MCP tool schemas with SHA-256 hashes; fail CI on unreviewed drift | [Trust Ledger](https://ledger.omnilert.tech) |
