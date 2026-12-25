@@ -39,11 +39,23 @@ is a free download with the same verdict in your menu bar.
 a dated, revocable audit of your install snippet and tool surface against a
 public pass bar. Our own record: **100, zero findings**.
 
+### 48h MCP Hardening Audit — £149
+
+Shipping an MCP server or agent config? OmniLertLab offers a fixed-scope
+human review of **one MCP server/config** for a one-time **£149**
+($189 at checkout depending on presentment currency): manual auth/transport/
+tool-permission/secret-handling review, prioritised findings, and a PR-ready
+diff where the fix is unambiguous — within 48 hours of receiving access
+details. mcp-doctor itself is downloaded ~800×/week on npm and stays free.
+
+**[Book the 48h MCP Hardening Audit — £149](https://buy.polar.sh/polar_cl_FZmpMQDlAI0CYwTdhcsEPQ91gsFkHx5bg6xue3DHrgd)**
+
 ### Featured
 
 | Project | What it does | |
 |---|---|---|
 | **[mcp-doctor](https://github.com/omnilertlab/mcp-doctor)** | Security scanner for MCP configs in Claude, Cursor, VS Code & Windsurf — secrets, dangerous permissions, tool poisoning, schema drift, 0–100 score, autofix | [Site](https://mcp-doctor.omnilert.tech) · [Glama](https://glama.ai/mcp/servers/omnilertlab/mcp-doctor) · [Verified](https://ledger.omnilert.tech/verified/mcp-doctor) |
+| **[agent-killcam](https://github.com/omnilertlab/agent-killcam)** | Replays how untrusted inputs hijack MCP configs and agent rulefiles — 47 bytes leaked, then the same payload blocked at 0 bytes. Synthetic honeypot replay, client-side, nothing uploaded | [Live killcam](https://omnilertlab.github.io/agent-killcam/) |
 | **[mcp-doctor-mac](https://github.com/omnilertlab/mcp-doctor-mac)** | Native macOS menu-bar guard for MCP configs — leaked secrets, dangerous tools, schema drift. Free + Pro $19 once, 14-day trial | [Site](https://mcp-doctor.omnilert.tech) |
 | **[rattle-by-example](https://github.com/omnilertlab/rattle-by-example)** | Learn Anthropic's **Rattle** by example — contracts, specs & proofs, with the interactive *Break the Proof* playground | [Playground](https://rattle.omnilert.tech/#play) |
 | **[mcp-lock](https://github.com/omnilertlab/mcp-lock)** | Pin MCP tool schemas with SHA-256 hashes; fail CI on unreviewed drift | [Trust Ledger](https://ledger.omnilert.tech) |
