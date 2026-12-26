@@ -40,12 +40,14 @@ finding. No account, no token, no upload. macOS: `brew tap omnilertlab/tap && br
 | **[agent-killcam](https://github.com/omnilertlab/agent-killcam)** | Watch one untrusted page hijack an agent chain (47 bytes leaked), then see the same payload blocked at 0 bytes — [live replay](https://omnilertlab.github.io/agent-killcam/) |
 | **[rattle-by-example](https://github.com/omnilertlab/rattle-by-example)** | Learn Anthropic's verified language Rattle through small, labelled examples and a *Break the Proof* [playground](https://rattle.omnilert.tech) |
 | **[cf-policy-guardian-lite](https://github.com/omnilertlab-products/cf-policy-guardian-lite)** | A deterministic allow/deny gate between an LLM's proposal and any real-world action, plus a D1 outbox — zero dependencies |
+| **[mcp-lock](https://github.com/omnilertlab/mcp-lock)** | Pin SHA-256 hashes of MCP tool schemas in `mcp-lock.json` and fail CI when a server changes its tools without review (`npx @omnilertlab/mcp-lock`) |
+| **[mcp-lock-action](https://github.com/omnilertlab/mcp-lock-action)** | One-line GitHub Action for the same drift gate: `uses: omnilertlab/mcp-lock-action@v1` |
 | **[homebrew-tap](https://github.com/omnilertlab/homebrew-tap)** | `brew install mcp-doctor` |
 | **[omnilert.tech](https://github.com/omnilertlab/omnilert.tech)** | The source of our website, built in the open (Next.js, Drizzle, MCP + OpenAPI surfaces for agents) |
 
 ### 🛠 Hosted tools & products
 
-- **[mcp-lock](https://www.npmjs.com/package/@omnilertlab/mcp-lock)** — pin MCP tool-schema hashes and fail CI on unreviewed drift (`npx @omnilertlab/mcp-lock`), backed by the public [MCP Trust Ledger](https://ledger.omnilert.tech)
+- **[MCP Trust Ledger](https://ledger.omnilert.tech)** — the public registry behind mcp-lock: pinned tool-schema hashes, conformance grades and a drift feed for public MCP servers
 - **[mcp-doctor for Mac](https://mcp-doctor.omnilert.tech/#mac)** — a native menu-bar build of the same checks (frozen; the CLI is where development happens)
 - **[mcp-doctor Verified](https://ledger.omnilert.tech/verified/mcp-doctor)** — a free, dated, revocable badge for MCP server authors
 - **[Camber](https://camber.omnilert.tech)** — EU technical-baseline monitoring (CRA, accessibility and consent signals)
