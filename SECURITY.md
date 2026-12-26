@@ -15,8 +15,9 @@ credential.
 
 For security issues in a specific OmniLertLab project, please use that
 project's own `SECURITY.md` instead — for example
-[mcp-doctor](https://github.com/omnilertlab/mcp-doctor) or
-[mcp-lock](https://github.com/omnilertlab/mcp-lock).
+[mcp-doctor](https://github.com/omnilertlab/mcp-doctor/security/policy)
+or [agent-killcam](https://github.com/omnilertlab/agent-killcam/security/policy).
+For anything else, email [hi@omnilert.tech](mailto:hi@omnilert.tech).
 
 ## Scope
 
