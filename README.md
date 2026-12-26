@@ -46,7 +46,7 @@ finding. No account, no token, no upload. macOS: `brew tap omnilertlab/tap && br
 ### 🛠 Hosted tools & products
 
 - **[mcp-lock](https://www.npmjs.com/package/@omnilertlab/mcp-lock)** — pin MCP tool-schema hashes and fail CI on unreviewed drift (`npx @omnilertlab/mcp-lock`), backed by the public [MCP Trust Ledger](https://ledger.omnilert.tech)
-- **[mcp-doctor for Mac](https://mcp-doctor.omnilert.tech/#mac)** — the same checks as a native menu-bar app
+- **[mcp-doctor for Mac](https://mcp-doctor.omnilert.tech/#mac)** — a native menu-bar build of the same checks (frozen; the CLI is where development happens)
 - **[mcp-doctor Verified](https://ledger.omnilert.tech/verified/mcp-doctor)** — a free, dated, revocable badge for MCP server authors
 - **[Camber](https://camber.omnilert.tech)** — EU technical-baseline monitoring (CRA, accessibility and consent signals)
 - **[Edge APIs](https://api.omnilert.tech)** — sanctions screening, domain trust and URL-to-Markdown over REST and remote MCP
